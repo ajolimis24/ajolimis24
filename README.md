@@ -1,181 +1,75 @@
-# Ajo Limis AL — Modern Animated Personal Portfolio Website
+<h1 align="center">Hi, I'm [Your Name] 👋</h1>
+<h3 align="center">[Headline, e.g. Full-Stack Developer · Cloud & Backend]</h3>
 
-A modern, animated personal portfolio website designed for **Ajo Limis AL** (Computer Science & Engineering Student and Software Developer), built using **React**, **Vite**, **Tailwind CSS**, and **Framer Motion**.
+<p align="center">
+  Building reliable, well-tested software with [core stack, e.g. Python, TypeScript and AWS].<br/>
+  📍 [City, Country] ([Timezone]) · 🎯 [Career goal, e.g. Open to Backend Engineer roles]
+</p>
 
-Inspired by a dark-mode luxury aesthetic with monumental 3D metallic typography, layered profile visuals, interactive glassmorphic cards, smooth sliding scroll effects, and verified content extracted directly from his resume.
-
----
-
-## 🌟 Live Features & Highlights
-
-- **Hero Screen**:
-  - Monumental metallic 3D typography: `PORTFOLIO`
-  - High-resolution developer portrait with layered transparent cutout depth
-  - Styled developer sub-headings (`Software Developer`) and direct contact pills
-  - Dynamic cycling text revolving through specialized technical roles
-  - Interactive "Explore My Work" and "Download Resume" CTA buttons with celebratory confetti animations
-- **About Me**:
-  - Highlights engineering journey at **KIT – Kalaignar Karunanidhi Institute of Technology** (B.E. Computer Science & Engineering, Expected 2029, CGPA 6.9/10)
-  - Key focus areas: Full-Stack Web Development, Intelligent Systems / ADAS, and Clean Code Principles
-- **Skills & Expertise**:
-  - Organized skill categories with custom icons and filter tabs:
-    - **Programming Languages**: Java, JavaScript, Python
-    - **Frontend Technologies**: React.js, HTML5, CSS3
-    - **Web & App Development**: Full Stack Web Development, Responsive UI, REST API Integration
-    - **Developer Tools & CI/CD**: GitHub Actions, Git, Debugging & Testing
-    - **Data & Core Engineering**: Database Management, UI/UX Design, Research & Analysis
-    - **Soft Skills**: Problem Solving, Adaptability & Quick Learning, Analytical Thinking, User-Focused Design
-- **Featured Projects**:
-  - **Student Management System**: Centralized academic record management platform built with Java, React.js, JavaScript, and Python.
-  - **ADAS in Indian Roads**: Advanced Driver Assistance Systems research concept addressing obstacle detection and collision alerts for Indian road conditions.
-  - Rich interactive modal ("View Architecture & Details") providing detailed feature breakdowns and impact analysis.
-- **Education & Certifications Timeline**:
-  - Vertical glowing timeline showcasing B.E. Computer Science and Engineering @ KIT (Expected 2029) and certified Java Programming credentials.
-- **Recruiter-Friendly Contact**:
-  - Direct links to Email (`ajolimis24@gmail.com`), Phone (`+91 8220464633`), LinkedIn, and GitHub.
-  - One-click copy buttons with instant feedback for email and phone number.
-  - Interactive contact message form with client-side validation and automated mailto draft generation.
-- **Performance & Accessibility**:
-  - Dark mode with low-contrast eye strain prevention.
-  - Ambient particle canvas background.
-  - Mobile-first responsive design for phones, tablets, and desktops.
-  - Full support for `prefers-reduced-motion` for accessibility.
+<p align="center">
+  <a href="[LinkedIn URL]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:[your@email.com]"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="[Portfolio URL]"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+</p>
 
 ---
 
-## 📁 Project Folder Structure
+## 🚀 Featured Projects
 
-```
-ajolimis24/
-├── public/
-│   ├── assets/
-│   │   ├── Ajo_Limis_Resume.pdf        # Verified resume PDF (downloadable)
-│   │   ├── profile_transparent.png     # Transparent cutout for layered 3D hero
-│   │   ├── profile.jpg                 # High-resolution studio portrait
-│   │   ├── student_management.jpg      # Preview graphic for Student Management System
-│   │   ├── adas_project.jpg            # Preview graphic for ADAS project
-│   │   └── hero_reference.png          # Reference design mockup
-│   └── favicon.svg
-├── src/
-│   ├── components/
-│   │   ├── About.jsx                   # Educational background, bio, and stats
-│   │   ├── Contact.jsx                 # Direct contact info, socials, and contact form
-│   │   ├── Education.jsx               # Vertical timeline for B.E. degree and certifications
-│   │   ├── Footer.jsx                  # Footer links, social links, and back-to-top
-│   │   ├── Hero.jsx                    # Hero screen with 3D metallic PORTFOLIO title
-│   │   ├── Icons.jsx                   # SVG icons (GitHub, LinkedIn)
-│   │   ├── Navbar.jsx                  # Sticky header with active section indicator
-│   │   ├── ParticlesBackground.jsx     # Ambient canvas particle background
-│   │   ├── ProjectModal.jsx            # Detailed project architecture modal popup
-│   │   ├── Projects.jsx                # Project gallery with preview cards
-│   │   └── Skills.jsx                  # Categorized skills grid with filter tabs
-│   ├── data/
-│   │   └── portfolioData.js            # Single source of truth for resume data
-│   ├── App.jsx                         # Root application orchestrator
-│   ├── index.css                       # Tailwind directives, metallic gradients, glassmorphism
-│   └── main.jsx                        # React root entry point
-├── index.html                          # SEO meta tags, Google Fonts (Inter, Outfit, Poppins)
-├── tailwind.config.js                  # Custom color tokens, font families, and keyframes
-├── postcss.config.js
-├── vite.config.js
-└── package.json
-```
+| Project | What it solves | Tech | Impact |
+|---|---|---|---|
+| **[Project 1](REPO_URL)** | [One sentence on the problem it solves] | `[Stack]` | [Metric, e.g. 40% lower latency] |
+| **[Project 2](REPO_URL)** | [One sentence on the problem it solves] | `[Stack]` | [Metric] |
+| **[Project 3](REPO_URL)** | [One sentence on the problem it solves] | `[Stack]` | [Metric] |
 
 ---
 
-## 🚀 Installation & Local Development
+## 🛠️ Tech Stack
 
-### Prerequisites
-- Node.js (v18 or higher recommended; v24 supported)
-- npm (v9 or higher)
+**Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-### Setup Steps
+**Frameworks & Libraries**
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-1. Navigate to the project directory:
-   ```bash
-   cd ajolimis24
-   ```
+**Cloud, DevOps & Tools**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
+**Databases**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-3. Launch the local development server:
-   ```bash
-   npm run dev
-   ```
-
-4. Open your browser and navigate to:
-   ```
-   http://localhost:5173/
-   ```
-
-5. Build for production:
-   ```bash
-   npm run build
-   ```
+> Delete any badge you wouldn't be comfortable being interviewed on.
 
 ---
 
-## 🛠️ How to Customize Your Content
+## 🎯 Current Focus
 
-### 1. Update Personal Info, Skills, and Projects
-All portfolio text, links, and content are centralized in a single file:
-👉 [src/data/portfolioData.js](src/data/portfolioData.js)
-
-To add new projects or update existing ones, simply edit the `portfolioData.projects` array:
-```javascript
-{
-  id: "your-project-id",
-  title: "Your Project Title",
-  role: "Lead Developer",
-  category: "Full Stack Web App",
-  image: "/assets/your_project_image.jpg",
-  shortDescription: "Short summary...",
-  technologies: ["React", "Node.js", "MongoDB"],
-  keyFeatures: ["Feature 1", "Feature 2"],
-  impact: "Project results...",
-  github: "https://github.com/ajolimis24/your-repo"
-}
-```
-
-### 2. Replace Your Resume PDF
-Place your updated resume PDF inside:
-```
-public/assets/Ajo_Limis_Resume.pdf
-```
-The "Download Resume" buttons on the website will automatically point to this file.
-
-### 3. Replace Profile Images
-To update your profile photos:
-- Main studio portrait: `public/assets/profile.jpg`
-- Hero layered transparent cutout: `public/assets/profile_transparent.png`
+- 🔨 **Building:** [Current project or job focus]
+- 📚 **Learning:** [Technology or certification]
+- 🏆 **Highlight:** [Hackathon win / merged PRs / article]
 
 ---
 
-## 🌐 Deployment Instructions
+## 📊 GitHub Stats
 
-### Deploy to Vercel (Recommended)
-1. Push your repository to GitHub:
-   ```bash
-   git add .
-   git commit -m "feat: complete modern animated portfolio website"
-   git push origin main
-   ```
-2. Log in to [Vercel](https://vercel.com) and click **"Add New Project"**.
-3. Import your `ajolimis24` repository.
-4. Framework Preset will automatically detect **Vite**.
-5. Click **"Deploy"**. Your site will be live with free global CDN and HTTPS!
-
-### Deploy to Netlify
-1. Connect your GitHub repository to [Netlify](https://www.netlify.com).
-2. Set Build Command: `npm run build`
-3. Set Publish Directory: `dist`
-4. Click **"Deploy Site"**.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ajolimis24&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajolimis24&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Top languages"/>
+</p>
 
 ---
 
-## 📜 License & Attribution
-
-Designed and developed for **Ajo Limis AL**. Built with React, Tailwind CSS, and Framer Motion.
+<p align="center">
+  <b>Open to:</b> [e.g. full-time roles · freelance · open-source collaboration]<br/>
+  📫 Best reached at <a href="mailto:[your@email.com]">[your@email.com]</a>
+</p>
