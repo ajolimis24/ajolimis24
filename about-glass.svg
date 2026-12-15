@@ -1,0 +1,162 @@
+<svg width="1000" height="360" viewBox="0 0 1000 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="About Ajo Limis AL - Liquid Glass Profile">
+  <defs>
+    <!-- Shifting Liquid Backdrop -->
+    <linearGradient id="liqBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0e7ff">
+        <animate attributeName="stop-color" values="#e0e7ff;#cffafe;#ede9fe;#e0f2fe;#e0e7ff" dur="14s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#cffafe">
+        <animate attributeName="stop-color" values="#cffafe;#ede9fe;#e0e7ff;#f0fdfa;#cffafe" dur="14s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Frosted Liquid Glass Fill -->
+    <linearGradient id="glassPane" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <!-- Inner Nested Glass Pill -->
+    <linearGradient id="glassPill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.42"/>
+    </linearGradient>
+
+    <!-- Specular Liquid Rim -->
+    <linearGradient id="liqRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="40%" stop-color="#7dd3fc" stop-opacity="0.65"/>
+      <stop offset="75%" stop-color="#c4b5fd" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <!-- Animated Specular Sheen -->
+    <linearGradient id="liqSheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Liquid Text Gradient -->
+    <linearGradient id="liqText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+
+    <filter id="liqBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+    <filter id="liqShadow" x="-15%" y="-15%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#1e3a8a" flood-opacity="0.14"/>
+    </filter>
+    <clipPath id="leftClip"><rect x="34" y="30" width="540" height="300" rx="28"/></clipPath>
+    <clipPath id="rightClip"><rect x="596" y="30" width="370" height="300" rx="28"/></clipPath>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1000" height="360" rx="26" fill="url(#liqBg)"/>
+
+  <!-- Refractive Liquid Orbs Behind Glass -->
+  <g filter="url(#liqBlur)">
+    <circle r="95" fill="#60a5fa" opacity="0.55">
+      <animate attributeName="cx" values="140;360;140" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="90;260;90" dur="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="105" fill="#a78bfa" opacity="0.5">
+      <animate attributeName="cx" values="520;300;520" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="270;80;270" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="90" fill="#2dd4bf" opacity="0.48">
+      <animate attributeName="cx" values="860;680;860" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="100;260;100" dur="16s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- LEFT LIQUID GLASS PANEL: Bio Paragraphs -->
+  <g filter="url(#liqShadow)">
+    <rect x="34" y="30" width="540" height="300" rx="28" fill="url(#glassPane)" stroke="url(#liqRim)" stroke-width="1.8"/>
+    <!-- Top Specular Gloss Arc -->
+    <ellipse cx="304" cy="44" rx="230" ry="10" fill="#ffffff" opacity="0.65"/>
+    <!-- Sweeping Liquid Sheen -->
+    <g clip-path="url(#leftClip)">
+      <rect x="-200" y="30" width="180" height="300" fill="url(#liqSheen)" transform="skewX(-18)">
+        <animate attributeName="x" values="-220;760" dur="6.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <text x="64" y="72" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#0284c7">ABOUT ME • PROFILE OVERVIEW</text>
+    <text x="64" y="102" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="22" font-weight="800" fill="url(#liqText)">Crafting Clean, User-First Software</text>
+
+    <!-- Paragraph 1 Glass Card -->
+    <rect x="58" y="120" width="492" height="82" rx="16" fill="url(#glassPill)" stroke="#ffffff" stroke-opacity="0.85"/>
+    <text x="74" y="144" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#1e293b">
+      Computer Science &amp; Engineering undergraduate at KIT (Coimbatore,
+    </text>
+    <text x="74" y="164" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#1e293b">
+      Class of 2029) building responsive, high-performance web applications
+    </text>
+    <text x="74" y="184" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#1e293b">
+      with Java, JavaScript, Python, and React.js.
+    </text>
+
+    <!-- Paragraph 2 Glass Card -->
+    <rect x="58" y="214" width="492" height="92" rx="16" fill="url(#glassPill)" stroke="#ffffff" stroke-opacity="0.85"/>
+    <text x="74" y="238" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#1e293b">
+      From database-driven Student Management portals to researching
+    </text>
+    <text x="74" y="258" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#1e293b">
+      obstacle detection &amp; collision-alert ADAS concepts for Indian roads,
+    </text>
+    <text x="74" y="278" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#1e293b">
+      I combine analytical rigor with fluid, modern UI/UX design.
+    </text>
+  </g>
+
+  <!-- RIGHT LIQUID GLASS PANEL: Engineering Highlights -->
+  <g filter="url(#liqShadow)">
+    <rect x="596" y="30" width="370" height="300" rx="28" fill="url(#glassPane)" stroke="url(#liqRim)" stroke-width="1.8"/>
+    <ellipse cx="781" cy="44" rx="150" ry="9" fill="#ffffff" opacity="0.65"/>
+    <g clip-path="url(#rightClip)">
+      <rect x="420" y="30" width="160" height="300" fill="url(#liqSheen)" transform="skewX(-18)">
+        <animate attributeName="x" values="420;1120" dur="7.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <text x="624" y="72" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#6366f1">HIGHLIGHTS</text>
+    <text x="624" y="100" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="20" font-weight="800" fill="url(#liqText)">Core Strengths</text>
+
+    <!-- Highlight Pill 1 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4.5s" repeatCount="indefinite"/>
+      <rect x="620" y="118" width="322" height="44" rx="14" fill="url(#glassPill)" stroke="#ffffff" stroke-opacity="0.9"/>
+      <circle cx="640" cy="140" r="5" fill="#0284c7"/>
+      <text x="654" y="145" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a">Full-Stack Web &amp; REST APIs</text>
+    </g>
+
+    <!-- Highlight Pill 2 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4.5s" begin="0.6s" repeatCount="indefinite"/>
+      <rect x="620" y="170" width="322" height="44" rx="14" fill="url(#glassPill)" stroke="#ffffff" stroke-opacity="0.9"/>
+      <circle cx="640" cy="192" r="5" fill="#7c3aed"/>
+      <text x="654" y="197" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a">ADAS &amp; Intelligent Systems</text>
+    </g>
+
+    <!-- Highlight Pill 3 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4.5s" begin="1.2s" repeatCount="indefinite"/>
+      <rect x="620" y="222" width="322" height="44" rx="14" fill="url(#glassPill)" stroke="#ffffff" stroke-opacity="0.9"/>
+      <circle cx="640" cy="244" r="5" fill="#0d9488"/>
+      <text x="654" y="249" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a">Certified Java SE / OOP</text>
+    </g>
+
+    <!-- Highlight Pill 4 -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4.5s" begin="1.8s" repeatCount="indefinite"/>
+      <rect x="620" y="274" width="322" height="44" rx="14" fill="url(#glassPill)" stroke="#ffffff" stroke-opacity="0.9"/>
+      <circle cx="640" cy="296" r="5" fill="#db2777"/>
+      <text x="654" y="301" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a">CGPA 6.9/10 • B.E. CSE (2029)</text>
+    </g>
+  </g>
+</svg>

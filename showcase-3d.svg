@@ -1,0 +1,190 @@
+<svg width="1000" height="340" viewBox="0 0 1000 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Featured 3D Project Showcase - Student Management System and ADAS in Indian Roads">
+  <defs>
+    <!-- Light Theme Liquid Gradient Backdrop -->
+    <linearGradient id="bg3d" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef2ff">
+        <animate attributeName="stop-color" values="#eef2ff;#e0f2fe;#f0fdfa;#f5f3ff;#eef2ff" dur="14s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#e0f2fe">
+        <animate attributeName="stop-color" values="#e0f2fe;#f5f3ff;#eef2ff;#f0fdfa;#e0f2fe" dur="14s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Frosted Light Liquid Glass Card -->
+    <linearGradient id="cardGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.82"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.38"/>
+    </linearGradient>
+
+    <linearGradient id="cardRim1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <linearGradient id="cardRim2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <linearGradient id="liqSheen3d" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+
+    <filter id="glow3d" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+    <filter id="drop3d" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#1e3a8a" flood-opacity="0.14"/>
+    </filter>
+    <clipPath id="card1Clip"><rect x="40" y="34" width="420" height="252" rx="22"/></clipPath>
+    <clipPath id="card2Clip"><rect x="540" y="34" width="420" height="252" rx="22"/></clipPath>
+  </defs>
+
+  <!-- Light Theme 3D Backdrop -->
+  <rect width="1000" height="340" rx="24" fill="url(#bg3d)"/>
+
+  <!-- Soft 3D Perspective Grid Floor -->
+  <g stroke="#6366f1" stroke-opacity="0.14" stroke-width="1">
+    <line x1="0" y1="270" x2="1000" y2="270"/>
+    <line x1="0" y1="295" x2="1000" y2="295"/>
+    <line x1="0" y1="322" x2="1000" y2="322"/>
+    <line x1="500" y1="250" x2="80" y2="340"/>
+    <line x1="500" y1="250" x2="260" y2="340"/>
+    <line x1="500" y1="250" x2="500" y2="340"/>
+    <line x1="500" y1="250" x2="740" y2="340"/>
+    <line x1="500" y1="250" x2="920" y2="340"/>
+  </g>
+
+  <!-- Ambient Pastel Refractive Orbs -->
+  <g filter="url(#glow3d)">
+    <circle r="85" fill="#93c5fd" opacity="0.65">
+      <animate attributeName="cx" values="180;340;180" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="100;220;100" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="90" fill="#c4b5fd" opacity="0.58">
+      <animate attributeName="cx" values="820;660;820" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="210;90;210" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="70" fill="#99f6e4" opacity="0.5">
+      <animate attributeName="cx" values="500;540;500" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="170;110;170" dur="10s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Floating Light Particles -->
+  <g fill="#3b82f6">
+    <circle cx="90" cy="60" r="2.5" opacity="0.35"><animate attributeName="cy" values="60;42;60" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="495" cy="52" r="3" opacity="0.4"><animate attributeName="cy" values="52;36;52" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="910" cy="70" r="2.5" opacity="0.35"><animate attributeName="cy" values="70;50;70" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="515" cy="285" r="2.5" opacity="0.3"><animate attributeName="cy" values="285;268;285" dur="5s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- Left 3D Floating Liquid Glass Card: Student Management System -->
+  <g filter="url(#drop3d)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="5.5s" repeatCount="indefinite"/>
+    <!-- 3D Depth Extrusion Layer -->
+    <rect x="46" y="42" width="420" height="252" rx="22" fill="#bae6fd" fill-opacity="0.45"/>
+    <!-- Main Liquid Glass Card -->
+    <rect x="40" y="34" width="420" height="252" rx="22" fill="url(#cardGlass)" stroke="url(#cardRim1)" stroke-width="1.8"/>
+    <ellipse cx="250" cy="46" rx="175" ry="8" fill="#ffffff" opacity="0.72"/>
+    <g clip-path="url(#card1Clip)">
+      <rect x="-140" y="34" width="140" height="252" fill="url(#liqSheen3d)" transform="skewX(-18)">
+        <animate attributeName="x" values="-160;580" dur="6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Isometric 3D Cube Icon -->
+    <g transform="translate(76, 74)">
+      <polygon points="0,-16 18,-6 0,4 -18,-6" fill="url(#cubeTop)"/>
+      <polygon points="-18,-6 0,4 0,24 -18,14" fill="url(#cubeLeft)"/>
+      <polygon points="18,-6 18,14 0,24 0,4" fill="url(#cubeRight)"/>
+    </g>
+
+    <text x="112" y="74" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#0284c7">FULL-STACK WEB APP</text>
+    <text x="112" y="96" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="800" fill="#0f172a">Student Management System</text>
+
+    <text x="64" y="136" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#334155">Centralized academic portal for student</text>
+    <text x="64" y="156" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#334155">records, attendance tracking &amp; marks.</text>
+
+    <!-- Liquid Glass Tech Pills -->
+    <rect x="64" y="182" width="66" height="26" rx="13" fill="#ffffff" fill-opacity="0.72" stroke="#7dd3fc"/>
+    <text x="97" y="199" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0369a1">Java</text>
+
+    <rect x="138" y="182" width="84" height="26" rx="13" fill="#ffffff" fill-opacity="0.72" stroke="#7dd3fc"/>
+    <text x="180" y="199" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0369a1">React.js</text>
+
+    <rect x="230" y="182" width="76" height="26" rx="13" fill="#ffffff" fill-opacity="0.72" stroke="#7dd3fc"/>
+    <text x="268" y="199" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0369a1">Python</text>
+
+    <rect x="314" y="182" width="96" height="26" rx="13" fill="#ffffff" fill-opacity="0.72" stroke="#7dd3fc"/>
+    <text x="362" y="199" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0369a1">REST APIs</text>
+
+    <!-- Footer Status -->
+    <circle cx="72" cy="248" r="4.5" fill="#16a34a">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="84" y="252" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">Academic Project • Relational DB &amp; Dashboard</text>
+  </g>
+
+  <!-- Right 3D Floating Liquid Glass Card: ADAS in Indian Roads -->
+  <g filter="url(#drop3d)">
+    <animateTransform attributeName="transform" type="translate" values="0 -4;0 5;0 -4" dur="6s" repeatCount="indefinite"/>
+    <!-- 3D Depth Extrusion Layer -->
+    <rect x="546" y="42" width="420" height="252" rx="22" fill="#ddd6fe" fill-opacity="0.48"/>
+    <!-- Main Liquid Glass Card -->
+    <rect x="540" y="34" width="420" height="252" rx="22" fill="url(#cardGlass)" stroke="url(#cardRim2)" stroke-width="1.8"/>
+    <ellipse cx="750" cy="46" rx="175" ry="8" fill="#ffffff" opacity="0.72"/>
+    <g clip-path="url(#card2Clip)">
+      <rect x="360" y="34" width="140" height="252" fill="url(#liqSheen3d)" transform="skewX(-18)">
+        <animate attributeName="x" values="360;1100" dur="6.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Isometric 3D Pyramid/Radar Icon -->
+    <g transform="translate(576, 74)">
+      <polygon points="0,-18 18,8 0,18 -18,8" fill="url(#cubeTop)" opacity="0.9"/>
+      <polygon points="0,-18 0,18 -18,8" fill="#8b5cf6"/>
+      <polygon points="0,-18 18,8 0,18" fill="#ec4899" opacity="0.85"/>
+    </g>
+
+    <text x="612" y="74" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#7c3aed">AI &amp; AUTOMOTIVE RESEARCH</text>
+    <text x="612" y="96" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="800" fill="#0f172a">ADAS in Indian Roads</text>
+
+    <text x="564" y="136" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#334155">Driver-assistance framework for mixed</text>
+    <text x="564" y="156" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#334155">traffic, obstacle detection &amp; collision alerts.</text>
+
+    <!-- Liquid Glass Tech Pills -->
+    <rect x="564" y="182" width="76" height="26" rx="13" fill="#ffffff" fill-opacity="0.72" stroke="#c4b5fd"/>
+    <text x="602" y="199" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6d28d9">Python</text>
+
+    <rect x="648" y="182" width="128" height="26" rx="13" fill="#ffffff" fill-opacity="0.72" stroke="#c4b5fd"/>
+    <text x="712" y="199" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6d28d9">Computer Vision</text>
+
+    <rect x="784" y="182" width="84" height="26" rx="13" fill="#ffffff" fill-opacity="0.72" stroke="#c4b5fd"/>
+    <text x="826" y="199" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6d28d9">UI/UX HUD</text>
+
+    <!-- Footer Status -->
+    <circle cx="572" cy="248" r="4.5" fill="#7c3aed">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="584" y="252" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">Research Concept • Predictive Collision Alerts</text>
+  </g>
+</svg>

@@ -1,100 +1,114 @@
+<!-- 3D Glassmorphic Animated Hero Banner -->
 
-
-<!-- Animated Gradient Wave Divider -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,50:38BDF8,100:818CF8&height=4" width="100%" />
-
-
-<!-- Animated Typing Header -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Ajo+Limis+AL+%F0%9F%91%8B;Full-Stack+Developer+%7C+CSE+Student;Building+Clean+Web+Apps+with+Java%2C+Python+%26+React" alt="Typing SVG" />
+  <img src="./banner.svg" alt="Ajo Limis AL - Full-Stack Developer 3D Animated Banner" width="100%" />
+</div>
+
+<!-- Animated Typing Role Switcher -->
+
+<div align="center">
+  <a href="https://github.com/ajolimis24">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=900&color=0284C7&center=true&vCenter=true&width=780&lines=Ajo+Limis+AL+%E2%80%A2+LEESHARK;Software+%26+Full-Stack+Web+Developer;Java+%E2%80%A2+React.js+%E2%80%A2+Python+Specialist;ADAS+Systems+Researcher+%7C+CSE+Undergrad+%40+KIT" alt="Typing SVG" />
   </a>
 </div>
 
+<!-- Interactive Action Badges -->
+
 <p align="center">
-  <a href="https://your-portfolio-link.com">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://github.com/ajolimis24">
+    <img src="https://img.shields.io/badge/LEESHARK-Portfolio_Site-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8" alt="LEESHARK Portfolio" />
   </a>
-  <a href="https://linkedin.com/in/your-linkedin">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://linkedin.com/in/ajo-limis-al/">
+    <img src="https://img.shields.io/badge/LinkedIn-Ajo_Limis_AL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:ajolimis24@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-ajolimis24%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <img src="https://img.shields.io/badge/Coimbatore-India-6366F1?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 </p>
 
-<!-- Animated Gradient Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<!-- Neon Wave Divider -->
 
-## 👋 About Me
-
-- 🎓 Computer Science & Engineering student at **KIT – Kalaignar Karunanidhi Institute of Technology** (B.E., 2029)
-- 💻 Building responsive, user-focused web applications with **Java**, **Python**, and **React**
-- ⚙️ Enjoy turning **REST APIs** and clean **UI/UX** into reliable software
-- 🤝 Open to **internships, collaborations, and learning opportunities**
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:E0E7FF,50:38BDF8,100:C4B5FD&height=3" width="100%" />
 
 ---
 
-## 🛠️ Tech Stack
+## ✨ About Me
 
-**Languages**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<!-- Liquid Glass Animated Bio & Highlights SVG -->
 
-**Frontend & APIs**  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-**DevOps & Tools**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+<div align="center">
+  <img src="./about-glass.svg" alt="About Ajo Limis AL - Liquid Glass Profile" width="100%" />
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## 🛠️ 3D Floating Tech Stack
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 Student Management System</h3>
-      <p>Web-based system to manage student records, attendance, and marks in one place.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      </p>
-      <a href="https://github.com/ajolimis24">📂 Repository</a> • <a href="#">🔗 Live Demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚗 ADAS in Indian Roads</h3>
-      <p>Driver-assistance concept for Indian road conditions, with obstacle detection and collision alerts.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Research-6366F1?style=flat-square" />
-        <img src="https://img.shields.io/badge/UI%2FUX_Design-EC4899?style=flat-square&logo=figma&logoColor=white" />
-      </p>
-      <a href="https://github.com/ajolimis24">📂 Repository</a> • <a href="#">🔗 Case Study</a>
-    </td>
-  </tr>
-</table>
+<!-- Custom Animated Glassmorphism Skills SVG -->
+
+<div align="center">
+  <img src="./skills.svg" alt="Animated 3D Floating Tech Stack" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+
+---
+
+## 🚀 Featured Projects (3D Showcase)
+
+<!-- Custom 3D Isometric & Neon Grid Project Showcase -->
+
+<div align="center">
+  <img src="./showcase-3d.svg" alt="3D Animated Project Showcase" width="100%" />
+</div>
+
+<br/>
+
+<details>
+  <summary><strong>🎓 Student Management System</strong> — <em>Full-Stack Web Application (Click to expand)</em></summary>
+  <br/>
+  <ul>
+    <li><strong>Overview:</strong> Centralized academic portal streamlining student records, attendance tracking, and marks evaluation.</li>
+    <li><strong>Stack:</strong> Java, React.js, JavaScript, Python, Relational Database Management, REST APIs.</li>
+    <li><strong>Impact:</strong> Eliminates paper-based administrative workflows with a responsive React.js dashboard.</li>
+    <li><strong>Link:</strong> <a href="https://github.com/ajolimis24">View on GitHub</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>🚗 ADAS in Indian Roads</strong> — <em>AI & Automotive Research Concept (Click to expand)</em></summary>
+  <br/>
+  <ul>
+    <li><strong>Overview:</strong> Conceptual Advanced Driver Assistance System designed for unpredictable mixed traffic in India.</li>
+    <li><strong>Stack:</strong> Python, Computer Vision Concepts, Obstacle Detection, Collision Alert Systems, UI/UX HUD Design.</li>
+    <li><strong>Impact:</strong> Models multi-stage audio-visual collision warnings for pedestrians, two-wheelers, and rickshaws.</li>
+    <li><strong>Link:</strong> <a href="https://github.com/ajolimis24">View on GitHub</a></li>
+  </ul>
+</details>
+
+---
+
+## 🎓 Education & Credentials
+
+| Credential                                    | Institution / Issuer                                             | Timeline / Details                                                   |
+| :-------------------------------------------- | :--------------------------------------------------------------- | :------------------------------------------------------------------- |
+| **B.E. Computer Science & Engineering** | KIT – Kalaignar Karunanidhi Institute of Technology, Coimbatore | Expected 2029 • **CGPA: 6.9 / 10**                            |
+| **Java Programming Certification**      | Certified Technical Coursework                                   | **Java SE / OOP Specialist** (OOP, Data Structures, Debugging) |
 
 ---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=ajolimis24&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajolimis24&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=ajolimis24&show_icons=true&theme=default&hide_border=true&bg_color=F8FAFC&title_color=1E3A8A&icon_color=0284C7&text_color=334155" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajolimis24&layout=compact&theme=default&hide_border=true&bg_color=F8FAFC&title_color=1E3A8A&text_color=334155" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ajolimis24&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=ajolimis24&theme=default&hide_border=true&background=F8FAFC&ring=0284C7&fire=6366F1&currStreakLabel=1E3A8A&sideLabels=334155&dates=64748B&currStreakNum=0F172A&sideNums=0F172A" alt="GitHub Streak" />
 </div>
 
 ---
@@ -109,5 +123,24 @@
   </picture>
 </div>
 
+---
+
+## 🖥️ Run the Interactive Portfolio Site Locally
+
+This repository also powers my interactive **React + Vite + Framer Motion + Tailwind CSS** portfolio website (`LEESHARK`):
+
+```powershell
+# 1. Clone the repository
+git clone https://github.com/ajolimis24/ajolimis24.git
+cd ajolimis24
+
+# 2. Install dependencies
+npm install
+
+# 3. Start the local dev server
+npm run dev
+```
+
 <!-- Animated Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E0E7FF,50:BAE6FD,100:DDD6FE&height=110&section=footer&text=Thanks%20for%20visiting%20%E2%80%A2%20Let's%20Build%20Something%20Great!&fontSize=20&fontColor=1E3A8A&animation=fadeIn" width="100%" />
